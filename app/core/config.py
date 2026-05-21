@@ -47,7 +47,7 @@ class Settings(BaseSettings):
             BASE_DIR / ".env.template",
             BASE_DIR / ".env"
         ),
-        env_nested_delimiter="__",
+        env_nested_delimiter="_",
         case_sensitive=False,
         extra="ignore",
     )

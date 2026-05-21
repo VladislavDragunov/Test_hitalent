@@ -1,4 +1,7 @@
-from app.models.employee import Employee
 from app.models.department import Department
+from app.models.employee import Employee
 
-__all__ = ['Employee', 'Department']
+__all__ = (
+    'Department',
+    'Employee',
+)
