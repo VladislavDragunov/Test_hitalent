@@ -95,7 +95,7 @@ async def update_department(
     department_data: DepartmentUpdate,
     service: DepartmentServiceDep,
     department_id: int = Path(..., gt=0),
-) -> DepartmentRead:
+):
     """
     Обновляет название подразделения или его родителя.
 
