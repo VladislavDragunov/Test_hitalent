@@ -36,7 +36,6 @@ async def create_department(
     return await service.create_department(department_data)
 
 
-
 @router.post(
     "/{department_id}/employees/",
     response_model=EmployeeRead,
@@ -58,8 +57,6 @@ async def create_employee(
         department_id=department_id,
         employee_data=employee_data,
     )
-
-
 
 
 @router.get(
@@ -106,8 +103,6 @@ async def update_department(
         department_id=department_id,
         department_data=department_data,
     )
-
-
 
 
 @router.delete(
